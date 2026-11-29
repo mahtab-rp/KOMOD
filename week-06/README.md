@@ -7,7 +7,7 @@
 **Deliverables:** This document — functional requirements, non-functional requirements, data requirements, and expanded User Stories with acceptance criteria for the whole backlog
 **SDLC:** Agile Scrum, 1-week sprints (see [week-01](../week-01/README.md))
 **Date:** 29 November 2026
-**Status:** Draft — awaiting Mahtab's approval before upload
+**Status:** Uploaded 29 November 2026
 
 ---
 
