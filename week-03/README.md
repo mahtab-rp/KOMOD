@@ -150,7 +150,7 @@ The WBS breaks the KOMOD MVP into manageable work packages. It is product-orient
 | PB-27 | Platform | As a user, I want the app to work well on my phone, so that I can upload and check outfits anywhere. | Must | 3 | Impl-2 |
 | PB-28 | Platform | As a user, I want my photos visible only to me, so that my wardrobe stays private. | Must | 3 | Impl-1 |
 
-**Totals:** 28 items · Must: 17 · Should: 8 · Could: 3 · Story points: 100 (Must: 63, Should: 28, Could: 9). The MVP is the 17 Must items (63 points); Should/Could items are ordered after them and are the first to be cut if time runs short.
+**Totals:** 28 items · Must: 19 · Should: 7 · Could: 2 · Story points: 101 (Must: 72, Should: 23, Could: 6). The MVP is the 19 Must items (72 points); Should/Could items are ordered after them and are the first to be cut if time runs short. (After Week 6: 27 items / 98 points — see week-07, §5.)
 
 ### 3.3 Acceptance Criteria — Top 10 Stories (detailed)
 
@@ -216,7 +216,8 @@ The WBS breaks the KOMOD MVP into manageable work packages. It is product-orient
 | Outfit Planner | PB-17 – PB-19 (3) | 1 | 11 | Impl-3 |
 | Smart Shopping | PB-20 – PB-22 (3) | 2 | 13 | Impl-3 |
 | Style Profile | PB-23 – PB-24 (2) | 0 | 8 | Impl-4 |
-| **Total** | **28** | **17** | **100** | — |
+| **Total** | **28** | **19** | **101** | — |
+After Week 6: 27 items, Must 19, 98 points (Style Profile 8 → 5 pts, PB-24 removed).
 
 ---
 
@@ -310,12 +311,12 @@ Weeks 4–7 do not start implementation items. That is deliberate: the planning 
 
 | Sprint | Goal | Backlog items | Exit criteria |
 |---|---|---|---|
-| Impl-1 — Vertical slice | One garment end-to-end | PB-03, PB-04, PB-05, PB-06, PB-07, PB-28 (23 pts) | Upload → detect → confirm → closet works for one real user |
+| Impl-1 — Vertical slice | One garment end-to-end | PB-03, PB-04, PB-05, PB-06, PB-07, PB-28 (24 pts) | Upload → detect → confirm → closet works for one real user |
 | Impl-2 — Closet & Stylist | Browse, filter, ask, save | PB-08, PB-09, PB-10, PB-11, PB-12, PB-13, PB-16, PB-27 (25 pts) | 3 outfits from a real closet; favourites saved |
 | Impl-3 — Planner & Shopping | Plan and buy wisely | PB-14, PB-15, PB-17, PB-18, PB-20, PB-21, PB-22 (29 pts) | Weekly calendar works; gap report and Wardrobe Value score shown |
-| Impl-4 — Profile, polish & release | Learn, test, ship | PB-19, PB-23, PB-24, PB-25, PB-26 (23 pts) | Tests pass; demo deployed; profile learns from saved outfits |
+| Impl-4 — Profile, polish & release | Learn, test, ship | PB-19, PB-23, PB-24, PB-25, PB-26 (19 pts) | Tests pass; demo deployed; profile learns from saved outfits |
 
-Total implementation: 100 points across 4 sprints, roughly 23–29 points per sprint — a sustainable pace for a solo developer, with the Must items (63 points) finished by the end of Impl-3 and Could items (PB-19, PB-24) only in Impl-4.
+Total implementation: 101 points across 4 sprints, roughly 19–29 points per sprint — a sustainable pace for a solo developer, with the Must items (72 points) finished by the end of Impl-3 and Could item (PB-19 only) only in Impl-4.
 
 **Velocity note:** the point totals above are estimates. After Impl-1, compare planned vs. completed points and re-estimate Impl-2 … Impl-4. Do not add scope to catch up; cut Could items first, then Should items, in that order.
 
@@ -349,7 +350,7 @@ Total implementation: 100 points across 4 sprints, roughly 23–29 points per sp
 | R4 | Vision accuracy (Week 2, RFP) is lower than 85% | Medium | High | User confirmation (PB-07) is the fallback; keep the provider swappable (1.5.1.1); re-run the RFP test in Impl-1 |
 | R5 | The data model changes after the API is built | Medium | Medium | Freeze the Garment model at the end of Impl-1; later changes need a migration and a backlog item, not a quiet edit |
 | R6 | Planning artefacts (Weeks 4–7) drift from the backlog | Low | Medium | Each week's README links back to the backlog IDs it affects; Week 7 reviews the backlog against Weeks 4–6 |
-| R7 | Solo project — illness, exams, or a lost week | Medium | Medium | Keep a 1-sprint buffer: Could items (PB-19, PB-24) are the buffer; the demo needs only the Must items |
+| R7 | Solo project — illness, exams, or a lost week | Medium | Medium | Keep a 1-sprint buffer: Could item (PB-19 only) is the buffer; the demo needs only the Must items |
 
 ---
 
