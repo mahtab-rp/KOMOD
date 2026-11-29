@@ -274,7 +274,7 @@ NPV and ROI say the project is cheap enough to be worth doing. They do not say i
 **Overall verdict: GO — with two conditions.**
 
 1. **Run the RFP accuracy test in Impl-1.** If category accuracy is below 85% or colour below 80%, change the vision provider before building the Stylist on top of it.
-2. **Freeze scope after Week 6.** No new feature enters the backlog as a Must after Week 6; new ideas go in as Could, or wait for a later release.
+2. **Freeze scope after Week 6.** No new feature enters the backlog as a Must after Week 6; new ideas go in as Could, or wait for a later release. (Update, 29 November 2026: the freeze is now recorded in Week 6, §7.3 — condition 2 is met; condition 1, the RFP accuracy test, is still open.)
 
 If either condition is broken, the verdict is re-opened in Week 7, not quietly carried forward.
 
