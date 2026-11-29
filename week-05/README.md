@@ -7,7 +7,7 @@
 **Deliverables:** This document — Project Charter, Project Scope Statement (PSS), and financial & technical feasibility (NPV/ROI)
 **SDLC:** Agile Scrum, 1-week sprints (see [week-01](../week-01/README.md))
 **Date:** 29 November 2026
-**Status:** Draft — awaiting Mahtab's approval before upload
+**Status:** Uploaded 29 November 2026
 
 ---
 
@@ -40,7 +40,7 @@ The Charter is the document that formally authorises the project. Once approved,
 | **Repository** | [mahtab-rp/KOMOD](https://github.com/mahtab-rp/KOMOD) (public, MIT licence) |
 | **Start of planning phase** | Week 1 — 29 November 2026 (course milestones, Week 1, §6.4) |
 | **End of planning phase** | Week 7 — phase review, testing & wrap-up |
-| **Implementation phase** | 4 sprints after Week 7: Impl-1 to Impl-4, 101 story points by row count (Week 3, §5.2 — see the reconciliation note in §9.1: Week 3's own totals line says 100, its rows add to 101) |
+| **Implementation phase** | 4 sprints after Week 7: Impl-1 to Impl-4, 98 points (27 items, after Week 6) by row count (Week 3, §5.2 — see the reconciliation note in §9.1: Week 3's own totals line says 100, its rows add to 101) |
 | **Authorisation** | This Charter, approved by the sponsor and the project manager |
 
 ### 2.2 Purpose and justification
@@ -56,7 +56,7 @@ People own many clothes but do not know what they own, forget items, and buy unn
 | O3 | Help the user plan the week | A 7-day calendar with one outfit slot per day, no outfit repeated from the last 3 days without asking | Impl-3 |
 | O4 | Help the user buy only what adds value | Every purchase recommendation carries a Wardrobe Value score (0–100) and a named gap; a recommended item adds ≥3 new combinations | Impl-3 |
 | O5 | Ship an MVP on free/low-cost tiers | Cash cost ≤$10/month in the MVP (Week 2, §7); demo deployable from `main` | Impl-4 |
-| O6 | Finish the planning phase | Weeks 1–7 documented, each in its own README, with a reviewed backlog of 28 items | Week 7 |
+| O6 | Finish the planning phase | Weeks 1–7 documented, each in its own README, with a reviewed backlog of 27 items | Week 7 |
 
 ### 2.4 High-level scope
 
@@ -86,7 +86,7 @@ Cash budget for the whole project (planning + implementation + 3 years of runnin
 | Vertical slice works | Impl-1 (24 pts) | Upload → detect → confirm → closet, for one real user |
 | Closet & Stylist work | Impl-2 (25 pts) | Browse, filter, ask, 3 outfits, save favourite |
 | Planner & Shopping work | Impl-3 (29 pts) | Weekly calendar, gap report, Wardrobe Value score |
-| Release | Impl-4 (19 pts) | Tests pass, demo deployed, Style Profile learning |
+| Release | Impl-4 (16 pts) | Tests pass, demo deployed, Style Profile learning |
 
 ### 2.8 High-level risks
 
@@ -116,13 +116,13 @@ KOMOD is a web application (React + Vite frontend, Node.js + Express backend, ma
 | D3 | AI Stylist (PB-12–PB-16) | Plain-language request → exactly 3 different outfits, all from the user's closet; swap one item; save favourite |
 | D4 | Outfit Planner (PB-17–PB-19) | 7-day calendar; repetition warning; 40-day reminder (PB-19 is a Could item — see §3.5) |
 | D5 | Smart Shopping (PB-20–PB-22) | Gap report; Wardrobe Value score 0–100; duplicate warning |
-| D6 | Style Profile (PB-23–PB-24) | Learns saved colours/styles over time (PB-24 is a Could item — see §3.5) |
+| D6 | Style Profile (PB-23 only) | Learns saved colours/styles over time (PB-24 was removed in Week 6, §7; its explanation lives as FR-11 under D3/PB-13) |
 | D7 | Platform (PB-01–PB-03, PB-25–PB-28) | Repo/branching, Kanban board, data model, API tests, deployment, mobile-first UI, privacy |
 | D8 | Demo | Deployed from `main`; full journey (upload → outfit → save) works end-to-end for one real user |
 
 ### 3.3 In scope (product scope)
 
-The 19 Must items (72 points) are the MVP and are non-negotiable. The 7 Should items (23 points) are in scope unless time runs short. The 2 Could items (6 points: PB-19 and PB-24) are in scope only if Impl-4 has capacity. The work packages are the WBS in Week 3, §2.1 (1.1–1.8). These are the row-by-row counts from Week 3, §3.2 — see the reconciliation note in §9.1, because Week 3's own totals line (17 Must / 63 points) does not match its table.
+The 19 Must items (72 points) are the MVP and are non-negotiable. The 7 Should items (23 points) are in scope unless time runs short. The 1 Could item (3 points: PB-19 only) is in scope only if Impl-4 has capacity. The work packages are the WBS in Week 3, §2.1 (1.1–1.8). These are the row-by-row counts from Week 3, §3.2 — see the reconciliation note in §9.1, because Week 3's own totals line (17 Must / 63 points) does not match its table.
 
 ### 3.4 Out of scope (explicit exclusions)
 
@@ -134,7 +134,7 @@ The 19 Must items (72 points) are the MVP and are non-negotiable. The 7 Should i
 
 ### 3.5 Scope notes carried from Week 4
 
-PB-19 (40-day unworn reminder) and PB-24 (suggestion explanations) were flagged in Week 4, §5.3 as candidates for removal for weak strategic alignment. **This document does not remove them.** The removal decision is a Week 6 decision, when requirements are written; until then both stay in the backlog as Could items and are the first to be cut if Impl-4 runs short. No scope in this PSS depends on either of them.
+PB-19 (40-day unworn reminder) and PB-24 (suggestion explanations) were flagged in Week 4, §5.3 as candidates for removal for weak strategic alignment. The decision is no longer pending: in Week 6 (§7) PB-19 was kept, narrowed, and PB-24 was removed and merged into PB-13 (its explanation survives as FR-11 under D3/PB-13). No scope in this PSS depends on PB-24.
 
 ### 3.6 Constraints
 
@@ -193,7 +193,7 @@ Technical feasibility asks: **can it be built with the chosen stack, by one stud
 | T2 | Vision accuracy | Unproven until the RFP test; thresholds are category ≥85%, colour ≥80% (Week 2, RFP) | **Medium** — the main technical risk | User confirmation (PB-07) as fallback; provider swappable (Week 2, §5.6); test in Impl-1, not later |
 | T3 | LLM reliability | LLM only ranks combinations the algorithm produces; it never invents a garment (Week 3, §2.2, item 1.5.3) | **High** — feasible | Validation layer before display; prompts versioned; per-user daily cap |
 | T4 | Data model | Relational model fits closet/outfit data; User, Garment, Outfit, PlannerEntry defined (Week 3, §2.2, item 1.6) | **High** — feasible | Freeze the Garment model at the end of Impl-1 (Week 3, R5) |
-| T5 | Solo-developer capacity | 101 points over 4 sprints, 19–29 pts/sprint (Week 3, §5.2, row-counted — see §9.1); WIP limits enforce one code item at a time | **Medium** — feasible with discipline | Could items (PB-19, PB-24) are the buffer; scope frozen after Week 6 |
+| T5 | Solo-developer capacity | 98 points over 4 sprints, 16–29 pts/sprint (Week 3, §5.2, row-counted — see §9.1); WIP limits enforce one code item at a time | **Medium** — feasible with discipline | Could item (PB-19 only) is the buffer; scope frozen after Week 6 |
 | T6 | Integration complexity | 11 components, but only 3 are built (algorithm, gap/value, product logic); the rest are SaaS with one adapter each (Week 2, §4) | **High** — feasible | One interface/adapter per external service; no vendor's raw response is the source of truth |
 | T7 | Privacy & security | Auth is bought, not built; photos owner-only; retention ≤30 days; delete on garment deletion (Week 2, §5.4, §5.5) | **High** — feasible | Follow the auth provider's quickstart exactly; test sign-up/sign-in/reset before the demo |
 | T8 | Performance | Vision runs once at upload, not at outfit time; outfit results cached; 10-second timeout with rule-based fallback (Week 2, risk 8) | **High** — feasible | Closet grid ≤3 s for 50 garments (Week 3, §3.3, PB-08) |
@@ -249,7 +249,7 @@ Technical feasibility asks: **can it be built with the chosen stack, by one stud
 | Benefits halved ($20/user/year) | +$4,839.38 | Still feasible |
 | Benefits at 10% of base ($4/user/year) | +$361.55 | Still feasible, barely |
 | Benefits at 0% (no user saves anything) | −$757.91 | Not feasible — but this means the product helps nobody, which would also fail O1–O4 |
-| Labour imputed: 101 points × ~4 hours ≈ 404 hours × $8/hour = $3,232 added to Year 0 | +$7,204.68 (ROI 238.8%) | Still feasible — the result does not depend on free labour |
+| Labour imputed: 98 points × ~4 hours ≈ 392 hours × $8/hour = $3,136 added to Year 0 | +$7,300.68 (ROI 246.9%) | Still feasible — the result does not depend on free labour |
 | Discount rate 20% instead of 10% | +$8,511.67 | Still feasible |
 
 \* At 20%: −180 + 1,880/1.20 + 4,560/1.44 + 6,840/1.728 = −180 + 1,566.67 + 3,166.67 + 3,958.33 = $8,511.67 — see note below.
@@ -268,7 +268,7 @@ NPV and ROI say the project is cheap enough to be worth doing. They do not say i
 |---|---|---|
 | Technical (§5) | **Feasible** | Mature stack; only vision accuracy and solo capacity are Medium, both mitigated |
 | Financial (§6) | **Feasible** | NPV +$10,436.68, ROI 1,455.6%, payback in Year 1, break-even at 8 users |
-| Operational (solo student) | **Feasible, with conditions** | 101 points / 4 sprints is sustainable only if scope is frozen after Week 6 and Could items are the buffer |
+| Operational (solo student) | **Feasible, with conditions** | 98 points / 4 sprints is sustainable only if scope is frozen after Week 6 and Could items are the buffer |
 | Schedule (Weeks 1–7 + Impl-1–4) | **Feasible** | Planning ends Week 7; implementation is 4 sprints with Must items done by Impl-3 |
 
 **Overall verdict: GO — with two conditions.**
@@ -289,7 +289,7 @@ If either condition is broken, the verdict is re-opened in Week 7, not quietly c
 | F3 | Pilot users do not adopt it — nobody photographs a whole wardrobe | Medium | High | 3-tap upload flow; test with 3–5 real users before Impl-2; demo with a real wardrobe, not seed data |
 | F4 | Solo developer loses a sprint (exams, illness) | Medium | Medium | Could items are the buffer; Must items finish by Impl-3, leaving Impl-4 as slack |
 | F5 | Benefit assumption is optimistic (users save less than $40/year) | Medium | Low | Sensitivity in §6.5: NPV stays positive down to $4/user/year |
-| F6 | Scope creep after Week 6 | Medium | High | Scope freeze (condition 2 in §7); Week 7 reviews the backlog against this PSS |
+| F6 | Scope creep after Week 6 | Medium | High | Scope freeze (condition 2 in §7), now recorded in Week 6, §7.3 — condition 2 met; Week 7 reviews the backlog against this PSS |
 
 ---
 
