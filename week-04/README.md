@@ -93,7 +93,7 @@ KOMOD's strategy is **differentiation through knowledge of what already exists**
 |---|---|---|---|
 | **Knowledge** — the user knows what they really own | Every garment digitised, searchable and accurate | My Closet: upload (PB-05), AI detection (PB-06), confirmation (PB-07), grid (PB-08), filters (PB-09), edit/delete (PB-10, PB-11) | ≥90% of a test wardrobe digitised; category accuracy ≥85%, colour ≥80% (Week 2 RFP); a garment findable in <10 seconds |
 | **Creativity** — new outfits from the same clothes | Three different, wearable outfits per request, from the user's own closet only | AI Stylist: plain-language request (PB-12), 3 outfits (PB-13), swap one item (PB-14), context-aware suggestions (PB-15), favourites (PB-16); Outfit Planner (PB-17, PB-18, PB-19) | ≥80% of suggestions use only owned garments; user saves ≥1 outfit per week; no outfit repeats the last 3 days' combination |
-| **Decision-making** — buy only what adds value | Every purchase recommendation backed by a gap and a score | Smart Shopping: gap report (PB-20), Wardrobe Value score (PB-21), duplicate warning (PB-22); Style Profile learning (PB-23, PB-24) | A recommended purchase adds ≥3 new combinations; duplicates are flagged before purchase; Wardrobe Value score is shown for every considered item |
+| **Decision-making** — buy only what adds value | Every purchase recommendation backed by a gap and a score | Smart Shopping: gap report (PB-20), Wardrobe Value score (PB-21), duplicate warning (PB-22); Style Profile learning (PB-23) | A recommended purchase adds ≥3 new combinations; duplicates are flagged before purchase; Wardrobe Value score is shown for every considered item |
 
 **Alignment verdict:** all 6 epics and all 28 backlog items map to at least one goal (see §5.2 for the two exceptions that do not). No epic exists only because it is fashionable; every epic is justified by a goal and a measure.
 
@@ -101,7 +101,7 @@ KOMOD's strategy is **differentiation through knowledge of what already exists**
 
 | | Helpful | Harmful |
 |---|---|---|
-| **Internal** | **Strengths** — S1: Solves a real, everyday problem with a clear slogan. S2: MVP is small and buildable (17 Must items, 63 points). S3: AI is bought (Vision/LLM SaaS), only the outfit algorithm is built — see Week 2. S4: Single owner, fast decisions, no coordination overhead. S5: Free-tier hosting and storage keep MVP cost at ~$0–10/month (Week 2). | **Weaknesses** — W1: Solo developer; illness or exams stop all work (Week 3, R7). W2: No real users yet; requirements are assumed, not observed. W3: Vision accuracy is unproven until the RFP test runs. W4: No design or marketing skill in-house; Figma wireframes are a first attempt. W5: Data model changes are expensive once the API is built (Week 3, R5). |
+| **Internal** | **Strengths** — S1: Solves a real, everyday problem with a clear slogan. S2: MVP is small and buildable (19 Must items, 72 points). S3: AI is bought (Vision/LLM SaaS), only the outfit algorithm is built — see Week 2. S4: Single owner, fast decisions, no coordination overhead. S5: Free-tier hosting and storage keep MVP cost at ~$0–10/month (Week 2). | **Weaknesses** — W1: Solo developer; illness or exams stop all work (Week 3, R7). W2: No real users yet; requirements are assumed, not observed. W3: Vision accuracy is unproven until the RFP test runs. W4: No design or marketing skill in-house; Figma wireframes are a first attempt. W5: Data model changes are expensive once the API is built (Week 3, R5). |
 | **External** | **Opportunities** — O1: Sustainability / "buy less" is a growing trend; the slogan fits it. O2: Vision and LLM APIs get cheaper and better every year. O3: University demo and course submission give a real deadline and audience. O4: Later expansion is natural (virtual try-on, social sharing) once the core works — all deferred, not in the MVP. | **Threats** — T1: Big wardrobe apps (e.g. Whering, Smart Closet) already exist. T2: AI providers change prices, limits or terms (Week 2 risk). T3: Users will not photograph their whole wardrobe — onboarding friction. T4: Privacy concern: photos of personal clothes on a cloud service. T5: Scope creep from "just one more feature" (Week 3, R1). |
 
 **Strategy implied by the SWOT (SO / WO / ST / WT):**
@@ -124,7 +124,7 @@ The McFarlan grid places each system by its impact on current operations (vertic
 | Quadrant | Systems / components | Why it sits here |
 |---|---|---|
 | **Strategic** — critical now and for the future | Outfit-combination algorithm (1.5.2); LLM Stylist integration (1.5.3); Wardrobe-gap / Wardrobe Value calculation (1.5.4) | These are KOMOD's differentiation: the only parts built, not bought (Week 2). Without them KOMOD is a photo album. They decide whether the strategy works. |
-| **High Potential** — not critical yet, may become strategic | Style Profile learning (PB-23, PB-24); Outfit Planner (PB-17–PB-19) | Learning and planning become the moat over time — the more the system knows the user, the harder it is to replace — but the MVP ships without them being mature. |
+| **High Potential** — not critical yet, may become strategic | Style Profile learning (PB-23); Outfit Planner (PB-17–PB-19) | Learning and planning become the moat over time — the more the system knows the user, the harder it is to replace — but the MVP ships without them being mature. |
 | **Key Operational** — critical now, not a differentiator | Vision API integration (1.5.1); Garments API (1.4.3); PostgreSQL data model (1.6.1); Cloudinary image storage (1.6.3); Auth (1.4.2) | The MVP cannot run without them, but they are bought SaaS (Week 2) and any competitor can buy the same. Their job is to work reliably, not to differentiate. |
 | **Support** — useful, low strategic impact | Email (Resend/SendGrid); deployment (Vercel + Render/Railway); Figma design artefacts; documentation (week-01 … week-07) | Necessary for running the project, but no user ever chooses KOMOD because of its email provider or its hosting. |
 
@@ -186,7 +186,7 @@ A compact view used to order the implementation sprints (Week 3, §5.2). Read to
 
 ### 5.1 Strategy statement
 
-> **KOMOD will win by knowing the user's wardrobe better than the user does, and by turning that knowledge into outfits — not into more shopping.** We build only what differentiates us (the outfit algorithm, the stylist, the gap/value calculation) and buy everything else (vision, LLM, auth, hosting, storage). We ship an MVP of 17 Must items (63 points) and cut Could items first if time runs short. We measure success by outfits created from owned clothes, not by items sold.
+> **KOMOD will win by knowing the user's wardrobe better than the user does, and by turning that knowledge into outfits — not into more shopping.** We build only what differentiates us (the outfit algorithm, the stylist, the gap/value calculation) and buy everything else (vision, LLM, auth, hosting, storage). We ship an MVP of 19 Must items (72 points) and cut Could items first if time runs short. We measure success by outfits created from owned clothes, not by items sold.
 
 ### 5.2 How Weeks 1–3 feed this analysis
 
@@ -194,7 +194,7 @@ A compact view used to order the implementation sprints (Week 3, §5.2). Read to
 |---|---|---|
 | Week 1 | SDLC (Agile Scrum), three goals, tech stack, repo structure | The goals are the alignment standard (§3.2); the stack defines what is bought vs. built (§4.1) |
 | Week 2 | Sourcing decisions, 11-component decision table, RFP KOMOD-RFP-2026-01 | Determines which systems sit in Key Operational (bought) vs. Strategic (built) in Matrix 1 |
-| Week 3 | WBS, 28-item backlog (100 points), Kanban board, sprint plan, critical path | Supplies the cost column of Matrix 2, the dependency column of Matrix 4, and the items checked for alignment below |
+| Week 3 | WBS, 28-item backlog (101 points) (27 items / 98 points after Week 6), Kanban board, sprint plan, critical path | Supplies the cost column of Matrix 2, the dependency column of Matrix 4, and the items checked for alignment below |
 
 ### 5.3 Backlog items that do NOT align — candidates for removal
 
@@ -205,7 +205,7 @@ Week 3, §9 promised this check. Two items are flagged; neither is removed yet �
 | **PB-19** — Reminder for clothes not worn in 40 days, with 3 new outfit ideas (Could, 3 pts, Impl-4) | Serves Creativity weakly and adds a notification system the MVP does not otherwise need; it is the only item that implies push notifications, which are not in the stack (Week 1, §7) and not in any other story. | **Candidate for removal.** Keep in the backlog as Could; cut first if Impl-4 runs short. If kept, it must reuse the planner, not add a notification service. |
 | **PB-24** — Explanation of suggestions ("I suggested this because…") (Could, 3 pts, Impl-4) | Serves no goal directly: it explains a decision rather than improving Knowledge, Creativity or Decision-making. It is a trust feature, not a goal feature. | **Candidate for removal.** Keep as Could; cut before any Should item. If kept, it is a one-line template on the outfit card, not a separate system. |
 
-All other 26 items map to at least one goal (see §3.2). No Must item is flagged: the MVP (63 points) is fully aligned.
+All other 26 items map to at least one goal (see §3.2). No Must item is flagged: the MVP (72 points) is fully aligned.
 
 ### 5.4 What Week 4 decides for Weeks 5–7
 
